@@ -36,3 +36,8 @@ Education, CGPA, projects, dates and listed skills are based on the supplied Noo
 
 ## Visual theme
 The full site uses the reference palette: warm ivory, deep green, peach, coral and mustard accents, with consistent styling across all sections.
+
+## 🚀 Live Demo
+👉 [Visit My Live Portfolio](https://noorulainofficial.github.io/my-first-html-website/)
+
+Hosted with GitHub Pages.
