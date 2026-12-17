@@ -43,3 +43,17 @@ Explore the deployed version of my portfolio:
 👉 [Visit My Live Portfolio](https://noorulainofficial.github.io/my-first-html-website/)
 
 The website is hosted using GitHub Pages.
+
+## ✨ Key Features
+
+- **Personalized Hero Section:** A welcoming introduction highlighting my identity, academic background, and passion for technology.
+- **About Me:** A brief overview of my journey, interests, and aspirations as a Computer Science student.
+- **Academic Journey:** Showcasing my education and learning experience at Muhammad Ali Jinnah University.
+- **Technical Expertise:** A structured overview of programming languages, web technologies, database management, and development tools.
+- **Featured Projects:** A dedicated showcase of academic projects, highlighting practical implementation and problem-solving abilities.
+- **Certifications & Achievements:** An elegant certificate gallery presenting learning milestones and accomplishments.
+- **Professional CV:** An integrated CV download option for easy access to my academic and professional profile.
+- **Interactive User Experience:** Smooth navigation, engaging hover effects, and interactive project details.
+- **Responsive Layout:** A consistent and seamless browsing experience across desktop, tablet, and mobile devices.
+- **Connect With Me:** Direct contact options through email and LinkedIn.
+
